@@ -76,3 +76,7 @@ done
 ```bash
 rm -f /dev/null && mknod /dev/null c 1 3 && chmod 666 /dev/null
 ```
+
+最终 flag 会输出到终端会话中
+
+![](./images/Snapzy_2026-11-15_02-41-02_381.png)
